@@ -1,1 +1,1 @@
-# week-3-english
+This application demonstrates efficient context management by using the with statement to ensure safe file handling and automatic closing. By implementing the a (append) mode, the system guarantees data persistence, allowing daily blockers and statuses to be logged continuously without loss of information.
